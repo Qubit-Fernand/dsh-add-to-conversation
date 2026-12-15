@@ -1,0 +1,56 @@
+{
+  "name": "dsh-add-to-conversation",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Select text in an answer, add the excerpt to the composer as a quote, and follow up on it.",
+  "license": "MIT",
+  "author": "Shuo Zhou",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "quote",
+    "annotation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Qubit-Fernand/dsh-add-to-conversation.git"
+  },
+  "homepage": "https://github.com/Qubit-Fernand/dsh-add-to-conversation#readme",
+  "bugs": {
+    "url": "https://github.com/Qubit-Fernand/dsh-add-to-conversation/issues"
+  },
+  "type": "module",
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets/icon-180.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

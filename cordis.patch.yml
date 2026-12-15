@@ -1,0 +1,7 @@
+# This bundle owns the transcript selection action, so the shipped quotation
+# plugin yields the `quote` text-interaction cell and its UserText node kind.
+- id: message-quotes
+  disabled: true
+- insert:
+    - id: add-to-conversation
+      name: dsh-add-to-conversation
