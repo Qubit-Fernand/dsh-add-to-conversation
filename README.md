@@ -1,5 +1,8 @@
 # dsh-add-to-conversation
 
+> **收录状态 / Market status（2026-12-29）**：尚未被 [DSH Market 精选列表](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 收录；上架 PR [#23302](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23302) 已通过 CI，正在等待维护者合并。  
+> **代码来源 / Code commit**：v0.2.0 的代码提交为 GitHub [`baff97c`](https://github.com/Qubit-Fernand/dsh-add-to-conversation/commit/baff97c7ed69b520ef9dea0564f734670128996a)，兼容 DSH `0.4.0-rc.1`。本仓库 `main` 之后可能包含仅文档更新；实际安装的 commit 记录在 DSH profile 的 `pnpm-lock.yaml` 中。
+
 在 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）的 Web GUI 里划词追问：选中助手回答里的一段文字，把它作为引用加进输入框，再接着问下去。
 
 Select text in a DSH answer, add the excerpt to the composer as an inline quote, and follow up on it. A collapsed quote bar sits above the composer.
