@@ -16,7 +16,7 @@ Select text in a DSH answer, add the excerpt to the composer as an inline quote,
 
 ## 安装
 
-要求 DSH 0.3.0-rc.2 或同一 minor 线（`engines.dsh: ^0.3.0-rc.2`）。在 DSH 的插件页用 **添加插件** 添加 GitHub 仓库，或使用 CLI：
+要求 DSH 0.4.0-rc.1 或同一 minor 线（`engines.dsh: ^0.4.0-rc.1`）。在 DSH 的插件页用 **添加插件** 添加 GitHub 仓库，或使用 CLI：
 
 ```sh
 dsh plugin --profile <your-profile> add github:Qubit-Fernand/dsh-add-to-conversation
@@ -42,7 +42,11 @@ dsh plugin --profile <your-profile> add github:Qubit-Fernand/dsh-add-to-conversa
 - 可写 Session 的判断与官方一致：普通会话和 `continuable` 的 subagent 可用，已移除 / 非 continuable 的 subagent 不出现。
 - 注释栏是对草稿 blockquote 的只读投影，不保存额外状态；手工输入的 `>` 引用块也会被计入。
 - 没有做原文原位高亮、编号锚点或跨消息引用存储。编号只出现在展开的注释栏里。
-- 目前以 DSH Desktop 的 `0.3.0-rc.2` 为运行环境开发；更老版本可能没有所需的 text-interaction / composer dock API。
+- 目前以 DSH Desktop 的 `0.4.0-rc.1` 为运行环境开发并验证；只声明兼容 `0.4.x`，不包含 0.3.x。
+
+## 更新记录
+
+- **0.2.0** — 适配 DSH `0.4.0-rc.1`：`engines.dsh` 更新为 `^0.4.0-rc.1`，并对齐客户端清单的加载依赖。已安装旧版时，重新执行安装命令或在插件页更新即可。
 
 ## 文件
 

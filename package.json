@@ -1,6 +1,6 @@
 {
   "name": "dsh-add-to-conversation",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Select text in an answer, add the excerpt to the composer as a quote, and follow up on it.",
   "license": "MIT",
@@ -22,7 +22,7 @@
   },
   "type": "module",
   "engines": {
-    "dsh": "^0.3.0-rc.2"
+    "dsh": "^0.4.0-rc.1"
   },
   "exports": {
     ".": "./index.js",
@@ -48,8 +48,11 @@
       "platform": "web",
       "immediately": true,
       "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-chat",
         "@deepseek-ai/dsh-client-ui-conversation",
-        "@deepseek-ai/dsh-client-locale"
+        "@deepseek-ai/dsh-client-ui-renderer"
       ]
     }
   }
